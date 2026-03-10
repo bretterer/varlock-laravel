@@ -1,5 +1,9 @@
 # Varlock for Laravel
 
+![Status: Beta](https://img.shields.io/badge/status-beta-orange)
+
+> **This package is under active development.** APIs may change before a stable release. Feedback and contributions are welcome!
+
 A Laravel integration for [Varlock](https://github.com/dmno-dev/varlock) — AI-safe `.env` files with schema validation, secret redaction, and leak prevention.
 
 Varlock replaces the traditional `.env` + `.env.example` workflow with a single `.env.schema` file that serves as the source of truth. AI agents can read your schema and validation rules without ever accessing secret values.
